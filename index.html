@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dead Zone — Service Status Monitor</title>
+  <meta name="description" content="We watch the internet's vital signs so you don't have to. Monitor 77+ services in real time with push alerts and incident history.">
+  <meta name="apple-itunes-app" content="app-id=6759991135">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: #1a1a1a;
+      background: #fff;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    header .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    .header-link {
+      font-size: 14px;
+      color: #666;
+      text-decoration: none;
+    }
+    .header-link:hover { color: #1a1a1a; }
+
+    /* Hero */
+    .hero {
+      padding: 80px 0 64px;
+      text-align: center;
+    }
+    .hero-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: #dc2626;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      padding: 6px 14px;
+      border-radius: 20px;
+      margin-bottom: 24px;
+    }
+    .hero h1 {
+      font-size: 48px;
+      font-weight: 700;
+      letter-spacing: -1.5px;
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      font-size: 18px;
+      color: #666;
+      line-height: 1.6;
+      max-width: 480px;
+      margin: 0 auto 40px;
+    }
+    .app-store-link {
+      display: inline-block;
+    }
+    .app-store-link img {
+      height: 54px;
+    }
+
+    /* Features */
+    .features {
+      padding: 64px 0;
+      border-top: 1px solid #f0f0f0;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+    .feature {
+      padding: 0;
+    }
+    .feature-icon {
+      width: 40px;
+      height: 40px;
+      background: #f5f5f5;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+      font-size: 20px;
+    }
+    .feature h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .feature p {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.5;
+    }
+
+    /* Footer */
+    footer {
+      padding: 32px 0;
+      border-top: 1px solid #f0f0f0;
+    }
+    footer .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .footer-copy {
+      font-size: 13px;
+      color: #999;
+    }
+    .footer-links {
+      display: flex;
+      gap: 20px;
+    }
+    .footer-links a {
+      font-size: 13px;
+      color: #999;
+      text-decoration: none;
+    }
+    .footer-links a:hover {
+      color: #1a1a1a;
+    }
+
+    @media (max-width: 600px) {
+      .hero { padding: 56px 0 48px; }
+      .hero h1 { font-size: 36px; }
+      .hero p { font-size: 16px; }
+      .features-grid { grid-template-columns: 1fr; gap: 24px; }
+      footer .container { flex-direction: column; gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">Dead Zone</div>
+      <a href="mailto:deadzoneapp@protonmail.com" class="header-link">Contact</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-badge">Service Status Monitor</div>
+      <h1>We watch the internet's vital signs</h1>
+      <p>Monitor 77+ services in real time. Get instant alerts when something goes down. All in one app.</p>
+      <a href="https://apps.apple.com/app/id6759991135" class="app-store-link">
+        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+      </a>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature">
+          <div class="feature-icon">&#x1F4E1;</div>
+          <h3>77+ Services</h3>
+          <p>Track GitHub, AWS, Cloudflare, Slack, Discord, Stripe, and dozens more from one dashboard.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">&#x26A1;</div>
+          <h3>Real-Time Monitoring</h3>
+          <p>Status checks every 60 seconds so you know the moment something changes.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">&#x1F514;</div>
+          <h3>Push Alerts</h3>
+          <p>Get notified instantly when a service you rely on goes down or recovers.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">&#x1F4CB;</div>
+          <h3>Incident History</h3>
+          <p>See active incidents and past outages with full component breakdowns.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-copy">&copy; 2025 Unbuilt Works</div>
+      <div class="footer-links">
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
